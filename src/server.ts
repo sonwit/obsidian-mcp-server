@@ -168,7 +168,7 @@ export function createServer(vault: Vault): McpServer {
     {
       title: "Replace note",
       description:
-        "Overwrite a whole note. Requires the version from your latest read_note, and fails if the note changed since (for example edited on the phone). Prefer edit_note or append_to_note when possible.",
+        "Overwrite a whole note. Requires the version from your latest read_note, and fails if the note changed since. Prefer edit_note or append_to_note when possible.",
       inputSchema: {
         path: pathParam,
         content: z.string().describe("New full content."),
